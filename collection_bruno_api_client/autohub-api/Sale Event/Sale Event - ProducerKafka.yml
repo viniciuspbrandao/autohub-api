@@ -1,0 +1,25 @@
+info:
+  name: Sale Event - ProducerKafka
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{autohub-api}}/sale-event"
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "mensagem": "VendedorID: 05, CarID: 10, Date: 06-02-2025"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

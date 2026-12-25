@@ -1,0 +1,39 @@
+info:
+  name: 04 Update car
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: "{{autohub-api}}/cars/:carId"
+  headers:
+    - name: Content-Type
+      value: application/json
+  params:
+    - name: carId
+      value: "1"
+      type: path
+  body:
+    type: json
+    data: |-
+      {
+        "id": 1,
+        "brand": "Ford",
+        "model": "Mustang",
+        "year": 2020,
+        "preco": 95000,
+        "cor": "preto",
+        "placa": "MUS-0001",
+        "quilometragem": 95000,
+        "combustivel": "Gasolina",
+        "transmissao": "Manual",
+        "numPortas": 4
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
