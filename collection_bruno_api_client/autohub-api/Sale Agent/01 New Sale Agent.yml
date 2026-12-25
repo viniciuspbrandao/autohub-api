@@ -1,0 +1,36 @@
+info:
+  name: 01 New Sale Agent
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{autohub-api}}/saleagent"
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "firstName": "Clark",
+        "lastName": "Kent",
+        "email": "clark.kent1234@dev.com",
+        "phone": "21912345678",
+        "password": "Password@123",
+        "birthDate": "1990-05-15",
+        "hireDate": "",
+        "accessLevel": "BASIC",
+        "salary": "5000.00",
+        "commission": "0",
+        "createdAt": "",
+        "updatedAt": ""
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

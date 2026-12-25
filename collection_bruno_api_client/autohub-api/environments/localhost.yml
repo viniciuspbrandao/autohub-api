@@ -1,0 +1,4 @@
+name: localhost
+variables:
+  - name: autohub-api
+    value: http://localhost:8080
